@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bm25s
-  version: "0.3.17"
+  version: "0.3.18"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/bm25s-${{ version }}.tar.gz
-  sha256: 4e61928bb899c09afde9cf5861eb3f1e87129ed98859a6fad9c020554ebfa41c
+  sha256: 90854da34dd98c65410fc7589328465dcc77cc9c20e61f5af37f48e028268b82
 
 build:
   number: 0
